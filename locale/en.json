@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt Enhancer",
+    "description": "Adds an Enhance button to the composer: rewrite an unsent draft into a clearer, more specific prompt and restore the original with one click. The rewrite is an independent model call and never enters the session log."
+  }
+}
