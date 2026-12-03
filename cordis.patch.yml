@@ -1,0 +1,5 @@
+# dsh-prompt-enhancer bundle patch: mount the Host half that serves the
+# enhancement route. The browser half rides the `dsh.client` manifest entry.
+- insert:
+    - id: prompt-enhancer
+      name: 'dsh-prompt-enhancer'
