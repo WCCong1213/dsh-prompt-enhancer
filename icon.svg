@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Prompt enhancer">
+  <defs>
+    <linearGradient id="pe-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b8def" />
+      <stop offset="1" stop-color="#8f6bf0" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#pe-g)" />
+  <path d="M32 12l3.9 10.6a6 6 0 0 0 3.6 3.6L50 30.1l-10.5 3.9a6 6 0 0 0-3.6 3.6L32 48.2l-3.9-10.6a6 6 0 0 0-3.6-3.6L14 30.1l10.5-3.9a6 6 0 0 0 3.6-3.6L32 12z" fill="#ffffff" />
+  <path d="M47.5 12.5l1.6 4.2 4.2 1.6-4.2 1.6-1.6 4.2-1.6-4.2-4.2-1.6 4.2-1.6 1.6-4.2z" fill="#ffffff" opacity="0.75" />
+  <path d="M18 42h10" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.85" />
+  <path d="M18 50h18" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.6" />
+</svg>
